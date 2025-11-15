@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Codebotics Security Policies</title>
+<style>
+body { font-family: Arial; background: #f0f0f0; margin: 0; padding: 0; }
+.header { background: #2563eb; color: white; padding: 20px; text-align: center; }
+.header h1 { margin: 0; }
+.container { display: flex; max-width: 1200px; margin: 0 auto; gap: 20px; padding: 20px; }
+.sidebar { width: 200px; background: white; padding: 15px; border-radius: 5px; height: fit-content; }
+.sidebar button { width: 100%; padding: 10px; margin: 5px 0; background: #f0f0f0; border: 1px solid #ddd; cursor: pointer; text-align: left; }
+.sidebar button:hover { background: #e0e0e0; }
+.sidebar button.active { background: #2563eb; color: white; }
+.content { flex: 1; background: white; padding: 20px; border-radius: 5px; }
+.content h1 { color: #2563eb; }
+.section { margin: 20px 0; border: 1px solid #ddd; }
+.section-title { background: #2563eb; color: white; padding: 12px; cursor: pointer; font-weight: bold; }
+.section-title:hover { background: #1d4ed8; }
+.section-body { padding: 15px; background: #f9f9f9; display: none; line-height: 1.6; }
+.section-body.show { display: block; }
+.policy-view { display: none; }
+.policy-view.active { display: block; }
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>🔒 Codebotics Security Policies</h1>
+<p>Easy-to-Understand Security Dashboard</p>
+</div>
+
+<div class="container">
+<div class="sidebar">
+<h3>Policies</h3>
+<button class="active" onclick="showPolicy('p0')">📚 Overview</button>
+<button onclick="showPolicy('p1')">🛡️ Info Security</button>
+<button onclick="showPolicy('p2')">🔐 Access Control</button>
+<button onclick="showPolicy('p3')">🔑 Passwords</button>
+<button onclick="showPolicy('p4')">💻 Devices</button>
+<button onclick="showPolicy('p5')">🤝 Vendors</button>
+<button onclick="showPolicy('p6')">🚨 Incidents</button>
+<button onclick="showPolicy('p7')">🔄 Backup</button>
+<button onclick="showPolicy('p8')">🗑️ Retention</button>
+<button onclick="showPolicy('p9')">⚙️ Changes</button>
+<button onclick="showPolicy('p10')">⚠️ Risk</button>
+</div>
+
+<div class="content">
+
+<!-- POLICY 0: OVERVIEW -->
+<div id="p0" class="policy-view active">
+<h1>📚 Overview - What is SOC 2?</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is SOC 2?</div>
+<div class="section-body show">
+SOC 2 is a security standard that proves a company has strong controls to protect customer data.
+
+It checks:
+• How we protect customer data
+• Who can access systems  
+• How we respond to security incidents
+• How we keep systems running 24/7
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Why These Policies Matter</div>
+<div class="section-body">
+These policies protect:
+✓ Customer data from hackers
+✓ Company data from theft
+✓ Our reputation from security breaches
+✓ Compliance with laws and regulations
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ 10 Key Policy Areas</div>
+<div class="section-body">
+🔐 Access & Authentication - Who can access what
+🛡️ Data Protection - How we keep data safe
+⚠️ Incident Response - What to do if hacked
+🔄 Business Continuity - Backup & disaster recovery
+📋 Compliance - Documentation & training
+</div>
+</div>
+</div>
+
+<!-- POLICY 1: INFORMATION SECURITY -->
+<div id="p1" class="policy-view">
+<h1>🛡️ Policy 1: Information Security</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+This is the main security policy. It says Codebotics will protect all information using:
+
+ADMINISTRATIVE: Policies, training, procedures
+TECHNICAL: Encryption, firewalls, access controls
+PHYSICAL: Locked offices, visitor badges, cameras
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ What You Must Do</div>
+<div class="section-body">
+✓ Complete security training every year (MANDATORY)
+✓ Never share passwords or credentials
+✓ Report anything suspicious to IT immediately
+✓ Protect customer data like it's your own
+✓ Follow all other security policies
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Who is Responsible?</div>
+<div class="section-body">
+Security Officer: Makes sure everyone follows the policy
+
+IT Team: Implements security tools and controls
+
+All Employees: Follows the rules and completes training
+</div>
+</div>
+</div>
+
+<!-- POLICY 2: ACCESS CONTROL -->
+<div id="p2" class="policy-view">
+<h1>🔐 Policy 2: Access Control</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ The Golden Rule: Least Privilege</div>
+<div class="section-body show">
+You get access to ONLY what you need for your job. Nothing more.
+
+Why? If your login credentials get stolen, the hacker can only access a limited amount of data.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Key Rules</div>
+<div class="section-body">
+❌ No Shared Accounts
+We need to know WHO did what (accountability)
+
+✓ MFA Required (Multi-Factor Auth)
+Passwords alone aren't secure enough
+
+✓ Quarterly Access Reviews
+We remove access you no longer need
+
+✓ Remove Access Within 24 Hours of Termination
+Fired or quit? Your access is gone immediately
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ How to Request Access</div>
+<div class="section-body">
+1. Ask your manager for access
+2. Manager approves in the IT system
+3. IT grants the access
+4. You're all set!
+
+Do NOT share accounts or passwords with coworkers.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ What Happens If You Break This</div>
+<div class="section-body">
+Using someone else's account = disciplinary action up to and including termination
+</div>
+</div>
+</div>
+
+<!-- POLICY 3: PASSWORDS -->
+<div id="p3" class="policy-view">
+<h1>🔑 Policy 3: Passwords & Multi-Factor Authentication</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ Password Requirements</div>
+<div class="section-body show">
+✓ At least 12 characters (PASSWORD1 is NOT strong enough)
+✓ Mix of: UPPERCASE, lowercase, numbers (123), symbols (!@#)
+✓ Different passwords for each system
+✓ Change annually (or immediately if hacked)
+✗ NEVER written down or shared
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Password Manager (Required)</div>
+<div class="section-body">
+You MUST use a password manager. Think of it as a secure digital vault:
+
+✓ Stores all your passwords securely
+✓ Generates strong random passwords automatically
+✓ Auto-locks after 15 minutes of inactivity
+✓ Only YOU can access (with your master password)
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Multi-Factor Authentication (MFA - MANDATORY)</div>
+<div class="section-body">
+MFA = Two ways to prove it's YOU:
+1. Something you know (your password)
+2. Something you have (your phone with authenticator app)
+
+Example: Even if a hacker has your password, they can't log in without your phone.
+
+Preferred apps: Microsoft Authenticator, Google Authenticator, Authy
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ If Your Password Gets Hacked</div>
+<div class="section-body">
+1. Tell IT IMMEDIATELY (Slack, email, or phone)
+2. Your password resets automatically
+3. Your account gets locked for safety
+4. IT monitors for suspicious activity
+
+NO PENALTIES - Hacks happen, we just need to know quickly
+</div>
+</div>
+</div>
+
+<!-- POLICY 4: DEVICES -->
+<div id="p4" class="policy-view">
+<h1>💻 Policy 4: Device Management</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+Every laptop, phone, and computer gets security protections to prevent theft, hacking, and data loss.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ All Devices MUST Have</div>
+<div class="section-body">
+🔒 Full Disk Encryption
+If device is stolen, data is unreadable/useless to thieves
+
+🔄 Automatic Updates
+Security patches install automatically
+
+🛡️ Antivirus/Endpoint Security
+Detects and removes malware
+
+📱 Mobile Device Management (MDM)
+IT can monitor and remotely wipe devices
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ If Your Device is Lost or Stolen</div>
+<div class="section-body">
+TELL IT IMMEDIATELY!
+
+1. IT remotely wipes the device (all data erased)
+2. You get a replacement device
+3. Your data is protected (gone, not in criminal hands)
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Your Responsibilities</div>
+<div class="section-body">
+✓ Don't disable security features
+✓ Don't leave devices unattended in public places
+✓ Keep auto-updates turned ON
+✓ Report device issues to IT
+✓ Return devices when you leave the company
+</div>
+</div>
+</div>
+
+<!-- POLICY 5: VENDORS -->
+<div id="p5" class="policy-view">
+<h1>🤝 Policy 5: Vendor Management</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+Codebotics uses many vendors (software companies, cloud providers, consultants).
+
+We make sure THEY have strong security too.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Before Hiring Any Vendor</div>
+<div class="section-body">
+✓ Background check on the company
+✓ Review their security practices
+✓ They provide SOC 2 or ISO 27001 certification
+✓ Reference checks from other customers
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Vendor Risk Levels</div>
+<div class="section-body">
+CRITICAL
+Access to customer data or sensitive systems. MUST have certifications
+
+HIGH-RISK
+Financial data or admin access. Must have security certifications
+
+STANDARD
+General software/services. Basic security review
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ If a Vendor Gets Hacked</div>
+<div class="section-body">
+They MUST tell us within 24 hours if our data is involved.
+
+We investigate and notify customers if necessary.
+</div>
+</div>
+</div>
+
+<!-- POLICY 6: INCIDENTS -->
+<div id="p6" class="policy-view">
+<h1>🚨 Policy 6: Incident Response</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+If a security incident happens (hacking, data leak, malware), we have a proven plan to respond quickly and minimize damage.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Examples of Security Incidents</div>
+<div class="section-body">
+• Hacker gains access to systems
+• Customer data is exposed
+• Malware infects our network
+• Employee accidentally shares sensitive data
+• Suspicious login from unknown location
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ How to Report an Incident</div>
+<div class="section-body">
+See something suspicious? Report immediately:
+
+📧 Email: security@codebotics.com
+💬 Slack: #security-incident
+📞 Phone: [Emergency Number]
+
+DO NOT investigate yourself - preserve evidence!
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Severity Levels</div>
+<div class="section-body">
+CRITICAL - Response in 30 minutes
+Confirmed customer data breach
+
+HIGH - Response in 2 hours
+Unauthorized system access
+
+MEDIUM - Response in 1 business day
+Suspected compromise
+
+LOW - Response in 1 week
+Failed hacking attempt
+</div>
+</div>
+</div>
+
+<!-- POLICY 7: BACKUP -->
+<div id="p7" class="policy-view">
+<h1>🔄 Policy 7: Business Continuity & Disaster Recovery</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+If our main data center goes down, gets hacked, or has a disaster, we have a backup plan to keep services running.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ The Backup Plan Covers</div>
+<div class="section-body">
+✓ Backup data centers in different locations
+✓ Real-time data copying (backup always current)
+✓ Automatic failover to backup systems
+✓ Monthly testing to ensure it works
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Key Terms</div>
+<div class="section-body">
+RTO (Recovery Time Objective)
+Max time systems can be down. Our goal: 4-24 hours
+
+RPO (Recovery Point Objective)
+Max data we can lose. Our goal: 1 hour of data or less
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ What This Means for Customers</div>
+<div class="section-body">
+Even if disaster strikes, Codebotics keeps running.
+
+Customer data is protected and systems recover quickly.
+</div>
+</div>
+</div>
+
+<!-- POLICY 8: RETENTION -->
+<div id="p8" class="policy-view">
+<h1>🗑️ Policy 8: Data Retention & Disposal</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+We keep data only as long as needed, then securely delete it.
+
+Why? To minimize risk and comply with privacy laws.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ How Long We Keep Data</div>
+<div class="section-body">
+Customer data: As long as contract, then deleted
+Financial records: 7 years (tax requirements)
+Employee files: 1 year after they leave
+Email: 1 year
+Backups: 30-90 days
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ How We Securely Delete Data</div>
+<div class="section-body">
+NOT just deleting files (hackers can recover deleted files):
+
+✓ Hard drives: 3+ pass wiping or physical destruction
+✓ Cloud: Verified deletion by provider
+✓ Backups: Encryption keys destroyed
+✓ Paper: Cross-cut shredding
+
+Every deletion certified and documented.
+</div>
+</div>
+</div>
+
+<!-- POLICY 9: CHANGES -->
+<div id="p9" class="policy-view">
+<h1>⚙️ Policy 9: Change Management</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+Any changes to company systems (software updates, code deployments, infrastructure) must be carefully controlled to prevent breaking things.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Three Types of Changes</div>
+<div class="section-body">
+STANDARD
+Routine patches, password resets. Pre-approved.
+
+MAJOR
+New software, database changes. Committee review required.
+
+EMERGENCY
+Active security incident. Bypass approval, log later.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Change Process for Major Changes</div>
+<div class="section-body">
+1. Submit change request with details
+2. Change committee reviews (risk, testing, rollback plan)
+3. Tested in safe (non-production) environment
+4. Approved for deployment
+5. Deployed during maintenance window
+6. Monitored closely for 24+ hours
+7. Issues? Rollback to previous version immediately
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Peer Code Review</div>
+<div class="section-body">
+Before deploying code:
+✓ Different developer reviews the code
+✓ Reviewer checks for bugs and security issues
+✓ Approves only if code is good quality
+✓ Prevents bad code from reaching customers
+</div>
+</div>
+</div>
+
+<!-- POLICY 10: RISK -->
+<div id="p10" class="policy-view">
+<h1>⚠️ Policy 10: Risk Assessment</h1>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▼ What is This Policy?</div>
+<div class="section-body show">
+We systematically identify security risks, score them by severity, and decide how to address them.
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Risk Scoring System</div>
+<div class="section-body">
+Each risk scored by:
+
+LIKELIHOOD: Will it happen? (1=Never ... 5=Almost certainly)
+IMPACT: How bad if it happens? (1=Tiny ... 5=Catastrophic)
+
+SCORE = Likelihood × Impact (1-25 total)
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Risk Levels</div>
+<div class="section-body">
+CRITICAL (20-25) = Fix immediately
+HIGH (12-19) = Fix soon
+MEDIUM (6-11) = Plan to address
+LOW (<6) = Accept or monitor
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ How to Handle Risks</div>
+<div class="section-body">
+MITIGATE: Implement controls to reduce the risk
+AVOID: Stop the risky activity entirely
+TRANSFER: Buy insurance to cover the cost
+ACCEPT: Live with the risk (only for low-risk items)
+</div>
+</div>
+
+<div class="section">
+<div class="section-title" onclick="toggle(this)">▶ Annual Risk Assessment</div>
+<div class="section-body">
+Every year we:
+✓ Identify new risks
+✓ Score and prioritize
+✓ Plan mitigation strategies
+✓ Report to executives
+✓ Track progress
+
+This keeps security continuously improving.
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+function showPolicy(id) {
+  var policies = document.querySelectorAll('.policy-view');
+  for (var i = 0; i < policies.length; i++) {
+    policies[i].classList.remove('active');
+  }
+  document.getElementById(id).classList.add('active');
+  
+  var buttons = document.querySelectorAll('.sidebar button');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].classList.remove('active');
+  }
+  event.target.classList.add('active');
+}
+
+function toggle(element) {
+  var body = element.nextElementSibling;
+  if (body.classList.contains('show')) {
+    body.classList.remove('show');
+    element.innerHTML = element.innerHTML.replace('▼', '▶');
+  } else {
+    body.classList.add('show');
+    element.innerHTML = element.innerHTML.replace('▶', '▼');
+  }
+}
+</script>
+
+</body>
+</html>
